@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T22:47:52Z",
+  "generated_at": "2026-11-30T23:48:01Z",
   "refresh_interval_minutes": 15,
   "description": "Openbare energiesnapshot; API-sleutels worden alleen server-side door GitHub Actions gebruikt.",
   "sources": {
