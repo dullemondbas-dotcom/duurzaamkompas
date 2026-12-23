@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T10:41:31Z",
+  "generated_at": "2026-12-23T17:35:01Z",
   "refresh_interval_minutes": 15,
   "description": "Openbare energiesnapshot; API-sleutels worden alleen server-side door GitHub Actions gebruikt.",
   "sources": {
@@ -32,8 +32,8 @@
       "data": null
     },
     "pvgis": {
-      "status": "model",
-      "message": "PVGIS langjarige modelberekening voor een referentiesysteem van 1 kWp, zuidgericht, 35° helling en 14% systeemverlies. Geen actuele meting of opbrengstgarantie.",
+      "status": "error",
+      "message": "PVGIS API: Expecting value: line 1 column 1 (char 0)",
       "updated_at": "2026-11-23T14:50:38Z",
       "data": {
         "location": {
